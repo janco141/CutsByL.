@@ -1,0 +1,26 @@
+/* Reset */
+* { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+body { background-color:#000; color:#FFD700; line-height:1.6; }
+section { padding:50px 20px; text-align:center; }
+
+/* Hero */
+.hero-img { width:100%; height:auto; border-radius:10px; margin-bottom:20px; }
+
+/* About & Services */
+#about img, .service-item img { width:100%; max-width:300px; border-radius:10px; margin:15px 0; }
+.services-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px; margin-top:20px; }
+
+/* Gallery slider */
+.slider { position:relative; width:100%; max-width:800px; margin:20px auto; overflow:hidden; }
+.slider img { width:100%; border-radius:10px; display:none; }
+.slider img.active { display:block; }
+#prev,#next { background-color:#FFD700; border:none; color:#000; font-size:2rem; padding:10px 20px; margin:10px; cursor:pointer; border-radius:5px; }
+
+/* Contact links */
+#contact a { color:#FFD700; text-decoration:none; }
+#contact a:hover { text-decoration:underline; }
+
+/* Navigation */
+nav { text-align:center; margin:20px 0; }
+nav a { color:#FFD700; text-decoration:none; margin:0 10px; font-weight:bold; }
+nav a:hover { text-decoration:underline; }
